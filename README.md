@@ -1,6 +1,6 @@
-# SKAB 시계열 이상 탐지 실습 (LSTM_AE)
+# SKAB 시계열 이상 탐지 실습
 
-이 저장소는 수업 실습을 위해 원본 **SKAB (Skoltech Anomaly Benchmark)** 저장소에서 필요한 파일(`data/`, `core/`, `notebooks/LSTM_AE.ipynb`)만 추려 재구성한 실습용 리포지토리입니다.
+이 저장소는 수업 실습을 위해 원본 **SKAB (Skoltech Anomaly Benchmark)** 저장소에서 필요한 파일(`data/`, `core/`, `notebooks/`)만 추려 재구성한 실습용 리포지토리입니다.
 
 ## 원본 출처 및 라이선스
 - **Original Repository:** [waico/SKAB](https://github.com/waico/skab)
@@ -11,7 +11,19 @@
 ## 폴더 구성
 - `data/`: SKAB v0.9 센서 데이터셋 (`anomaly-free`, `valve1`, `valve2`, `other`, 총 35개 CSV 파일)
 - `core/`: 평가 지표 계산 및 공통 모듈
-- `notebooks/`: 실습용 코드 (`LSTM_AE.ipynb`)
+- `notebooks/`: 이상 탐지 알고리즘별 실습 노트북 (`LSTM_AE.ipynb` 외 다수)
+
+### 포함된 노트북 목록 (`notebooks/`)
+- `LSTM_AE.ipynb` (LSTM Autoencoder — **주요 실습**)
+- `Conv_AE.ipynb` (Convolutional Autoencoder)
+- `Vanilla_AE.ipynb` (Feed-Forward Autoencoder)
+- `Vanilla_LSTM.ipynb` (Vanilla LSTM)
+- `isolation_forest.ipynb` (Isolation Forest)
+- `ArimaFD.ipynb` (ARIMA-based Fault Detection)
+- `mscred.ipynb` (MSCRED)
+- `MSET.ipynb` (Multivariate State Estimation Technique)
+- `t2_SKAB.ipynb` (Hotelling's T-squared)
+- `t2_with_q_SKAB.ipynb` (PCA-based T-squared + Q statistics)[cite: 4]
 
 ## 데이터셋 컬럼 설명
 각 CSV 파일은 테스트베드 센서에서 수집된 다변량 시계열 데이터로, 아래 컬럼으로 구성됩니다.
