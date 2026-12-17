@@ -1,3 +1,11 @@
+# SKAB 시계열 이상 탐지 실습 (LSTM_AE)
+
+이 저장소는 수업 실습을 위해 원본 **SKAB (Skoltech Anomaly Benchmark)** 저장소에서 필요한 파일(`data/`, `core/`, `notebooks/LSTM_AE.ipynb`)만 추려 재구성한 실습용 리포지토리입니다.
+
+## 원본 출처 및 라이선스
+- **Original Repository:** [waico/SKAB](https://github.com/waico/skab)
+- 원본 데이터셋 및 코드의 저작권과 라이선스는 원본 저장소의 `LICENSE` 파일을 따릅니다.
+
 # ![skab](docs/pictures/skab.png)
 
 🛠🛠🛠**The testbed is under repair right now. Unfortunately, we can't tell exactly when it will be ready and we be able to continue data collection. Information about it will be in the repository. Sorry for the delay.**
